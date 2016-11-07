@@ -3,6 +3,10 @@ You can use any type of small oven as long as it works, the followings are some 
 
 ## The design concern of upcycling bread machine 
 I use  a broken sunbeam 4810, rated 570w in 120v
+
+### disadvantage: 
+small working area: ~ `5*15 cm, but should be big enough for smaller projects   
+
    
 ### air flow 
 fan * 2 
