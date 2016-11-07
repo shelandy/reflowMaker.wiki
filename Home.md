@@ -1,0 +1,24 @@
+# Welcome to the reflowOven wiki!
+You can use any type of small oven as long as it works, the followings are some thoughts regrading using bread machine 
+
+## The design concern of upcycling bread machine 
+I use  a broken sunbeam 4810, rated 570w in 120v
+   
+### air flow 
+    fan * 2 
+* one for [outtake](https://goo.gl/photos/fR2cHgUMWjkoFeHk6)
+* one for intake [intake](https://goo.gl/photos/CefxLLm4Aiqv3Z8M8)
+* possible [conversion for fan at bottom] (https://goo.gl/photos/NPswD8jhQebaWNHw7)
+
+##
+
+### PID control
+SSR module. e.g., Grove - Relay
+MAX6675 Module + K Type Thermocouple Temperature Sensor
+110V -> 5V step down DC-> DC module, e,g, any extra cell phone charger)
+
+### UI
+    it is possible to reuse [the old UI](https://goo.gl/photos/5UmXFPw5oheJLNh56)
+    4 Digit LED Display Module (e.g. TM1637)
+    two buttons (recycling from an broken PC)
+    Arduino Uno  or Arduino Pro Mini Board
